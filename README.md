@@ -20,5 +20,11 @@
 
 ## 🎯 Goal
 To become a skilled software developer and build useful real-world projects.
-
+📂Projects
+🔵JAVA Programs
+🔵HTML/Web Development Projects
+🔵DBMS& MySQL Projects
+🔵C/C++ Practice Programs
+🛋️Connect With Me
+@krishnaswain2520
 Thanks for visiting my profile! 🚀
